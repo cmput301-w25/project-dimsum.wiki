@@ -1,7 +1,7 @@
-Welcome to the project-dimsum wiki!
+Welcome to the Project-dimsum wiki!
 
 
-first meeting notes:
-1. basic introductions with managing TA
-2. communicated expectations and limits of individuals wokring on the project. established methods for communication with TA and what to do in case of stress
-3. established "meeting minute" - a summary of recent meeting and set goals for following meetings.
+First meeting notes:
+1. Basic introductions with our managing TA
+2. Communicated expectations and limits of individuals working on the project. Established methods for communication with TA and what to do in case of stress.
+3. Established "meeting minutes" - a summary of recent meetings and set goals for following meetings.
