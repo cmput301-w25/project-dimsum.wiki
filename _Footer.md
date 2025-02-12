@@ -1,1 +1,1 @@
-Meeting Notes: https://github.com/Wyngs/dimsum/wiki/List-of-Meetings
+https://github.com/cmput301-w25/project-dimsum/wiki/List-of-Meetings
