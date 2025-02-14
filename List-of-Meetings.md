@@ -9,5 +9,4 @@ Went over project requirements and how much we had progressed since last week's 
 
 **Feb 13th**2025:
 Went over UI in Figma, made extensive progress in design. 
-Johanns: 
-#work done from last meeting: 
+### Johanns:### work done from last meeting: 
