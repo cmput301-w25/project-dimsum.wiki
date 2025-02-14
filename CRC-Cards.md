@@ -43,7 +43,7 @@
 ## Mood CRC card:
 | **Mood** |   |
 |---------------------|----------------|
-| - Encapsulate distinct emotional states (anger, confusion, disgust, fear, happiness, sadness, shame, surprise)  | - MoodEvent  |
+| - Encapsulate distinct emotional states (anger, confusion, disgust, fear, happiness, sadness, shame, surprise)  | - MoodEvent |
 | - Provide a consistent icon/emoticon and color for each emotional state |  |
 
 ## Location CRC card:
