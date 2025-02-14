@@ -22,4 +22,5 @@ format is: _work completed/work to be done:_
 #kaelli: created the whole home page, profile discovery, search bar flows in figma / I will make some xml files 
 
 #bhavya: Login/register flow, mailbox, some user profile icons, colour scheme, logo,  splash screen, login screen, profile login / will do xml files 
-#chloe
+
+#chloe: Add/Edit mood flow, add profile pic, filters/sorting in feed, search/view/request to follow user flows in UI mockup. / will start some xml files this week
