@@ -1,5 +1,7 @@
 Welcome to the meetings page! Here you will find a list of all our recorded team meetings:
 
-Jan 29th 2025: This was our first ever team meeting! We were introduced to our guiding TA and we established means of communication with him. From there, we went over the timeline of the project, the workload and expectations we set for oureslves and wanted to meet. Additionally, we were given helpful advice on how to pace ourselves through the project, and what to expect as we progressed further in the semester. As this was our first meeting, we didn't have any work to report, and we concluded the meeting.
+**Jan 29th 2025**: This was our first ever team meeting! We were introduced to our guiding TA and we established means of communication with him. From there, we went over the timeline of the project, the workload and expectations we set for oureslves and wanted to meet. Additionally, we were given helpful advice on how to pace ourselves through the project, and what to expect as we progressed further in the semester. As this was our first meeting, we didn't have any work to report, and we concluded the meeting.
 
 Feb 5th 2025: We were introduced to the project and given a list of requirements. Our TA went over each requirement with us, and set the standards we were to meet at this point for each of them. He gave us assistance in the order we should do each step, and gave us a bit more information on how to complete them well. He also told us to manage our time well given that we also have other classes that are important, and to be mindful of how much time we can commmit. Finally, we went briefly over the wow-factor in our app. We had a brief discusssion, describing a luck-based roll system with an implemented currency.
+
+Feb 12th 2025: 
