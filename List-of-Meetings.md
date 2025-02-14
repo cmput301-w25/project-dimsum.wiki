@@ -5,3 +5,9 @@ Welcome to the meetings page! Here you will find a list of all our recorded team
 **Feb 5th 2025**: We were introduced to the project and given a list of requirements. Our TA went over each requirement with us, and set the standards we were to meet at this point for each of them. He gave us assistance in the order we should do each step, and gave us a bit more information on how to complete them well. He also told us to manage our time well given that we also have other classes that are important, and to be mindful of how much time we can commmit. Finally, we went briefly over the wow-factor in our app. We had a brief discusssion, describing a luck-based roll system with an implemented currency.
 
 **Feb 12th **2025: 
+Went over project requirements and how much we had progressed since last week's meeting. We had completed CRC cards, converted the project backlog and a rough UI Diagram. We then went and clarified further requirements and improvements we could make to our current implementations of the Project Part 2 Requirements.
+
+**Feb 13th**2025:
+Went over UI in Figma, made extensive progress in design. 
+Johanns: 
+#work done from last meeting: 
