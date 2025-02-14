@@ -15,11 +15,11 @@ format is: _work completed/work to be done:_
 
 #johanns: completed product backlog with help from savio and worked on Figma, on personal profile view / xml files related to figma
 
-##savio: UI mockup w/ Harshit's help. Within the storyboard I did Map, Logout, Mood history, and edited some of the pages where I added buttons so I can connect them to eachother/ create some of the xml files
+#savio: UI mockup w/ Harshit's help. Within the storyboard I did Map, Logout, Mood history, and edited some of the pages where I added buttons so I can connect them to eachother/ create some of the xml files
 
-###harshit: did crc cards and ui specifically the login and register pages and mapping the storyboard / create some xml files
+#harshit: did crc cards and ui specifically the login and register pages and mapping the storyboard / create some xml files
 
-###kaelli: created the whole home page, profile discovery, search bar flows in figma / I will make some xml files 
+#kaelli: created the whole home page, profile discovery, search bar flows in figma / I will make some xml files 
 
-###bhavya: Login/register flow, mailbox, some user profile icons, colour scheme, logo,  splash screen, login screen, profile login / will do xml files 
-###chloe
+#bhavya: Login/register flow, mailbox, some user profile icons, colour scheme, logo,  splash screen, login screen, profile login / will do xml files 
+#chloe
