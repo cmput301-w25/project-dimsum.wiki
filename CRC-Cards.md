@@ -3,7 +3,7 @@
 |---------------------|----------------|
 | - Manage user identity (username)  | - Profile  |
 | - Own and manage the user's Profile | - MoodHistory |
-| - Track which users they follow and which users follow them | - Other |
+| - Track which users they follow and which users follow them | - FollowManager |
 | - Grant or revoke permission for followers to view mood events |  |
 
 ## Profile CRC card:
