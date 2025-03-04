@@ -24,3 +24,13 @@ format is: _work completed/work to be done:_
 #bhavya: Login/register flow, mailbox, some user profile icons, colour scheme, logo,  splash screen, login screen, profile login / will do xml files 
 
 #chloe: Add/Edit mood flow, add profile pic, filters/sorting in feed, search/view/request to follow user flows in UI mockup. / will start some xml files this week
+
+### Feb 26th 2025:
+
+Reviewed project part 2 requirements, noted some members couldn't do as much work this week because of other class commitments 
+
+#johanns: worked with savio to turn the add-activity fragment into activity so it can work on every activity/ will do 2.02 and 2.03
+
+#savio: finished 1.01,03,04,05,06 
+
+#chloe made 
