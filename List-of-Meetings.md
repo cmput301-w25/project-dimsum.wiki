@@ -35,11 +35,13 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #bhavya: started working on creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods
 
-#chloe made UML
+#chloe helped implement 3.01 and created UserProfileActivity. Started some Follow/Following functionality including XML files and FirestoreHelper methods to store MoodEvents and following/followers
 
 ### March 5th 2025:
 
 #bhavya: Completed creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods
+
+#Chloe: input validation through fire store for login, personal mood history.
 
 ### March 10th 2025:
 
@@ -48,3 +50,5 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 #kallie: Implemented controller classes with integration tests. Cleaned up code by refactoring SocialSetting and Mood into enums, adding custom exceptions and constants. Add UserSession to handle storing the state of the User session in SharedPreferences. Change MoodEvents to use one timestamp value to make it easier to parse Firebase documents into MoodEvent objects, as well as store MoodEvents in UTC. Use controller classes in activities.
 
 #Harshit: Implemented filtering in mood history by week and word with integration tests. Added the moodevent view the entire moodevent. Added partial string matching with Levenshtein distance to account for user typing mistakes. Added Xmls for filtering the mood. Fixed bugs with new database implementations. 
+
+#Chloe: Implemented UI tests and did UML diagram. Changed some toasts to snack bars to make testing easier. Added comments to explain classes.
