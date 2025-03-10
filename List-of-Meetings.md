@@ -43,6 +43,6 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 ### March 10th 2025:
 
-#bhavya: Made an app guideline. Updated setup instructions and key features. Added testing for creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods.  
+#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added testing for creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods. Made an app guideline. Updated setup instructions and key features.
 
 #kallie: Implemented controller classes with integration tests. Cleaned up code by refactoring SocialSetting and Mood into enums, adding custom exceptions and constants. Add UserSession to handle storing the state of the User session in SharedPreferences. Change MoodEvents to use one timestamp value to make it easier to parse Firebase documents into MoodEvent objects, as well as store MoodEvents in UTC. Use controller classes in activities.
