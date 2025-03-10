@@ -33,4 +33,14 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #savio: finished 1.01,03,04,05,06 
 
+#bhavya: started working on creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods
+
 #chloe made 
+
+### March 5th 2025:
+
+#bhavya: Completed creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods
+
+### March 10th 2025:
+
+#bhavya: Made an app guideline. Updated setup instructions and key features. Added testing for creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods.  
