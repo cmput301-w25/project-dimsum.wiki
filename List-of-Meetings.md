@@ -35,7 +35,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #bhavya: started working on creating list in mood history, automatically sorting moods in reverse chronological order and creating a method to filter list with specific moods
 
-#chloe made 
+#chloe made UML
 
 ### March 5th 2025:
 
