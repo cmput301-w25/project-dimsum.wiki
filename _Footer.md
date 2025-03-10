@@ -1,1 +1,1 @@
-[Welcome to the Project-dimsum wiki!](https://github.com/cmput301-w25/project-dimsum/wiki/List-of-Meetings)
+[Meeting Notes](https://github.com/cmput301-w25/project-dimsum/wiki/List-of-Meetings)
