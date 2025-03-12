@@ -53,5 +53,6 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #Chloe: Implemented UI tests and did UML diagram. Changed some toasts to snack bars to make testing easier. Added comments to explain classes.
 
+#Johanns: implemented photo storage integration in firebase, added UI test with photos with Savio in addmoodtest. Fixed related bugs.
 
 #Savio: Implemented tests for MoodHistory and fixed up AddMood bugs. Helped with photo tests. Fixed a couple bugs in moodhistory.
