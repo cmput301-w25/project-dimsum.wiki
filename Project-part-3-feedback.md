@@ -1,0 +1,5 @@
+- Some of the classes can go in the utils package. This is minor and can be done in no time before the due date of part 4
+- Javadoc is missing for a number of classes. Refer to the rubric posted on eclass for more details.
+- FirestoreTestUtil can be inside the tearDown() function, no need to make a class on its own. Same with toastMatcher, can be a method inside a test class. 
+- git commits message can be more descriptive
+- Overall good job :)
