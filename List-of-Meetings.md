@@ -64,6 +64,8 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: Started working on adding the map functionality.
 
+#Savio: Started working on level system for wow factor.
+
 ### March 19th 2025: 
 
 #bhavya: Fixed a major bug that doesn't let users edit and delete mood events, this was important to finish the development of offline functionality. Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
@@ -75,6 +77,9 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 #bhavya: Finished working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). Finished working on the task to filter my mood following list to show only mood events with a particular emotional state.
 
 #kallie: added the ability to view other users mood events, and filter mood events in the map.
+
+###March 30th
+#Savio: Added a level system and pfp change based on level but haven't added a way to get exp yet.
 
 ### March 31st 2025:
 
