@@ -78,7 +78,8 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: added the ability to view other users mood events, and filter mood events in the map.
 
-###March 30th
+
+### March 30th 2025:
 
 
 #Savio: Added a level system and pfp change based on level but haven't added a way to get exp yet.
