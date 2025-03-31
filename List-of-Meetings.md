@@ -63,7 +63,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 ### March 19th 2025: 
 
-#bhavya: Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
+#bhavya: Fixed a major bug that doesn't let users edit and delete mood events, this was important to finish the development of offline functionality. Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
 
 ### March 26th 2025:
 
@@ -71,4 +71,4 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 ### March 31st 2025:
 
-#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users.
+#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users. Updated app guide.
