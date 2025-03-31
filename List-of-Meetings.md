@@ -71,4 +71,4 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 ### March 31st 2025:
 
-#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users. Updated app guide.
+#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users. Updated app guide, key features and setup instructions.
