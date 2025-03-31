@@ -61,18 +61,24 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #bhavya: Started working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 
+#Johanns: Started work on offline syncing.
 
 #kallie: Started working on adding the map functionality.
 
-#Savio: Started working on level system for wow factor.
+#Savio: Started working on level system for wow factor. And started work on offline syncing
 
 ### March 19th 2025: 
+#Savio: Added offline syncing functionality with Edit and Delete functions
+
+#Johanns:Added offline syncing functionality with Add function. Strated working on level system with Savio.
 
 #bhavya: Fixed a major bug that doesn't let users edit and delete mood events, this was important to finish the development of offline functionality. Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
 
 #kallie: added the ability to view user’s own events, click on them to show mood event details.
 
 ### March 26th 2025:
+
+#Johanns: Spruced up offline syncing with toast messages. Still have to work around bug with offline changes displaying properly on UI after reconncting
 
 #bhavya: Finished working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). Finished working on the task to filter my mood following list to show only mood events with a particular emotional state.
 
@@ -81,7 +87,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 ### March 30th 2025:
 
-
+#Johanns: Added XP attainement through mood posting. Redesigned entire UI of app with new font and Icons for nav bar. Added sync button to load changes from offline to online seamlessely 
 #Savio: Added a level system and pfp change based on level but haven't added a way to get exp yet.
 
 ### March 31st 2025:
