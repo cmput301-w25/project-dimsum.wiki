@@ -56,3 +56,19 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 #Johanns: implemented photo storage integration in firebase, added UI test with photos with Savio in addmoodtest. Fixed related bugs.
 
 #Savio: Implemented tests for MoodHistory and fixed up AddMood bugs. Helped with photo tests. Fixed a couple bugs in moodhistory.
+
+### March 12th 2025: 
+
+#bhavya: Started working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+
+### March 19th 2025: 
+
+#bhavya: Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
+
+### March 26th 2025:
+
+#bhavya: Finished working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). Finished working on the task to filter my mood following list to show only mood events with a particular emotional state.
+
+### March 31st 2025:
+
+#bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users.
