@@ -61,14 +61,23 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #bhavya: Started working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
 
+
+#kallie: Started working on adding the map functionality.
+
 ### March 19th 2025: 
 
 #bhavya: Fixed a major bug that doesn't let users edit and delete mood events, this was important to finish the development of offline functionality. Started working on the task to filter my mood following list to show only mood events with a particular emotional state.
+
+#kallie: added the ability to view user’s own events, click on them to show mood event details.
 
 ### March 26th 2025:
 
 #bhavya: Finished working on the task to view as a list the 3 most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first). Finished working on the task to filter my mood following list to show only mood events with a particular emotional state.
 
+#kallie: added the ability to view other users mood events, and filter mood events in the map.
+
 ### March 31st 2025:
 
 #bhavya: Updated UI mockup to add screenshots from the app for all the features implemented so far. Added mock users. Updated app guide, key features and setup instructions.
+
+#kallie: finalized the map by adding the ability to filter mood events within 5 km. Fixed a bug where the map would not center when location permissions are not already allowed. Added a new mood event details fragment to view other users mood event details without the edit and delete options.
