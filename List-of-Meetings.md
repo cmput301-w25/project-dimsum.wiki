@@ -67,6 +67,8 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #Savio: Started working on level system for wow factor. And started work on offline syncing
 
+#Chloe: Implemented ability to search users and view other users pages. Created following, followers, and follow requests functionality, and added more tests for firebase operations in regards to searching/following users. 
+
 ### March 19th 2025: 
 #Savio: Added offline syncing functionality with Edit and Delete functions
 
@@ -76,6 +78,8 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: added the ability to view user’s own events, click on them to show mood event details.
 
+#Chloe: Created Logo and started working on UI. Added commenting functionality to all mood events.
+
 ### March 26th 2025:
 
 #Johanns: Spruced up offline syncing with toast messages. Still have to work around bug with offline changes displaying properly on UI after reconncting
@@ -84,6 +88,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: added the ability to view other users mood events, and filter mood events in the map.
 
+# Chloe: implemented Public/Private mood events and fixed get3mostrecentMoodEvents to only show public events from following. 
 
 ### March 30th 2025:
 
@@ -98,3 +103,5 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 #kallie: finalized the map by adding the ability to filter mood events within 5 km. Fixed a bug where the map would not center when location permissions are not already allowed. Added a new mood event details fragment to view other users mood event details without the edit and delete options.
 
 #Savio: Added wow factor tests and also fixed MoodHistory tests to match the current UI as it wasn't working anymore
+
+#Chloe: Small UI details. Fixed commenting UI bug. Organized source code in to more packages. Added tests for commenting functionality. updated UML diagram.
