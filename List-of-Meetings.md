@@ -90,4 +90,4 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: finalized the map by adding the ability to filter mood events within 5 km. Fixed a bug where the map would not center when location permissions are not already allowed. Added a new mood event details fragment to view other users mood event details without the edit and delete options.
 
-#Added wow factor tests and also fixed MoodHistory tests to match the current UI as it wasn't working anymore
+#Savio: Added wow factor tests and also fixed MoodHistory tests to match the current UI as it wasn't working anymore
