@@ -88,6 +88,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 ### March 30th 2025:
 
 #Johanns: Added XP attainement through mood posting. Redesigned entire UI of app with new font and Icons for nav bar. Added sync button to load changes from offline to online seamlessely 
+
 #Savio: Added a level system and pfp change based on level but haven't added a way to get exp yet.
 
 ### March 31st 2025:
