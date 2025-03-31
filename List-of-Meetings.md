@@ -88,7 +88,7 @@ Reviewed project part 2 requirements, noted some members couldn't do as much wor
 
 #kallie: added the ability to view other users mood events, and filter mood events in the map.
 
-# Chloe: implemented Public/Private mood events and fixed get3mostrecentMoodEvents to only show public events from following. 
+#Chloe: implemented Public/Private mood events and fixed get3mostrecentMoodEvents to only show public events from following. 
 
 ### March 30th 2025:
 
